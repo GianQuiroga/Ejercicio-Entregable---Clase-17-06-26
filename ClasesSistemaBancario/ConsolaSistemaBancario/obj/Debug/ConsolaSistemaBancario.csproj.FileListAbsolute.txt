@@ -1,0 +1,10 @@
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\bin\Debug\ConsolaSistemaBancario.exe.config
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\bin\Debug\ConsolaSistemaBancario.exe
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\bin\Debug\ConsolaSistemaBancario.pdb
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\bin\Debug\ClasesSistemaBancario.dll
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\bin\Debug\ClasesSistemaBancario.pdb
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\obj\Debug\ConsolaSistemaBancario.csproj.AssemblyReference.cache
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\obj\Debug\ConsolaSistemaBancario.csproj.CoreCompileInputs.cache
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\obj\Debug\ConsolaS.DF6076C7.Up2Date
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\obj\Debug\ConsolaSistemaBancario.exe
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ConsolaSistemaBancario\obj\Debug\ConsolaSistemaBancario.pdb

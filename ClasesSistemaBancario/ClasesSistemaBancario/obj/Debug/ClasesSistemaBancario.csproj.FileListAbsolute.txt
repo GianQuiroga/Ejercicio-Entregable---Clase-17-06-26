@@ -1,0 +1,6 @@
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ClasesSistemaBancario\bin\Debug\ClasesSistemaBancario.dll
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ClasesSistemaBancario\bin\Debug\ClasesSistemaBancario.pdb
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ClasesSistemaBancario\obj\Debug\ClasesSistemaBancario.csproj.AssemblyReference.cache
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ClasesSistemaBancario\obj\Debug\ClasesSistemaBancario.csproj.CoreCompileInputs.cache
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ClasesSistemaBancario\obj\Debug\ClasesSistemaBancario.dll
+C:\Users\GianLuca\source\repos\ClasesSistemaBancario\ClasesSistemaBancario\obj\Debug\ClasesSistemaBancario.pdb
